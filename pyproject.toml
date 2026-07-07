@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agnews-classifier"
+version = "1.0.0"
+description = "AG News topic classifier API converted from AG_news.ipynb"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "scikit-learn",
+    "nltk",
+    "joblib",
+    "pandas",
+]
+
+[tool.setuptools]
+packages = ["agnews", "app"]
+
+[tool.setuptools.package-dir]
+agnews = "src/agnews"
+app = "app"
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]

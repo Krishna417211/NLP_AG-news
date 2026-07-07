@@ -1,0 +1,16 @@
+{
+  "name": "agnews-tfidf-logreg",
+  "task": "news topic classification (4 classes)",
+  "classes": {
+    "1": "World",
+    "2": "Sports",
+    "3": "Business",
+    "4": "Sci/Tech"
+  },
+  "features": "TfidfVectorizer(max_features=5000)",
+  "classifier": "LogisticRegression(max_iter=1000)",
+  "dataset": "AG News (Zhang et al. 2015), 120k train / 7.6k test",
+  "test_accuracy": 0.9059,
+  "trained_at": "2026-07-06T20:36:46.878226+00:00",
+  "train_seconds": 39.6
+}
