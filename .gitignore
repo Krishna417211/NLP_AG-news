@@ -1,0 +1,10 @@
+.venv/
+.venv-test/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.env
+
+# Auto-downloaded dataset (fetched by agnews.data at runtime)
+data/*.csv
